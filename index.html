@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alseny CAMARA - Portfolio | Finance Digitale</title>
+    <meta name="description"
+        content="Portfolio d'Alseny Camara, étudiant en Finance Digitale spécialisé en Data Science et FinTech pour l'Afrique de l'Ouest.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">ALSENY CAMARA</div>
+        <nav>
+            <ul>
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn">Me contacter</a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>Alseny CAMARA</h1>
+            <p>Finance Digitale | Data Science | FinTech</p>
+            <a href="#projets" class="btn">Voir mes projets</a>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <div class="apropos-contenu">
+                <div class="apropos-texte">
+                    <p>Étudiant en Finance Digitale, passionné par la Data et les technologies FinTech au service de
+                        l'inclusion
+                        financière en Afrique de l'Ouest.</p>
+                    <p>Actuellement en Master Finance Digitale, je combine des compétences en data science et
+                        développement web
+                        pour construire des solutions financières adaptées aux réalités ouest-africaines. J'ai notamment
+                        travaillé sur un pipeline de scoring de crédit pour une startup fictive de microfinance, et
+                        développé
+                        une plateforme de tontine digitale responsable.</p>
+                </div>
+                <img src="assets/ALSENY.JPG" alt="Photo d'Alseny Camara" class="photo-profil">
+            </div>
+        </section>
+
+        <section id="competences">
+            <h2>Compétences</h2>
+
+            <div class="competence-card">
+                <h3>Data Science</h3>
+                <ul>
+                    <li>Python, Machine Learning</li>
+                    <li>Modélisation prédictive</li>
+                    <li>SQL & traitement des données</li>
+                </ul>
+            </div>
+
+            <div class="competence-card">
+                <h3>Design UX/UI</h3>
+                <ul>
+                    <li>Figma, Stitch, Wireframe</li>
+                </ul>
+            </div>
+
+            <div class="competence-card">
+                <h3>Analyse financière et FinTech</h3>
+                <ul>
+                    <li>UEMOA, microfinance</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section id="projets">
+            <h2>Projets sélectionnés</h2>
+
+            <article class="projet-card">
+                <img src="assets/tontine.png" alt="Aperçu du projet Tontine Digitale">
+                <h3>Tontine Digitale Responsable</h3>
+                <p>Plateforme d'épargne collective et de prêt digital.</p>
+                <a href="projects.html" class="btn">Voir le projet Tontine Digitale</a>
+            </article>
+
+            <article class="projet-card">
+                <img src="assets/scoring.png" alt="Aperçu du projet Scoring de Crédit">
+                <h3>Pipeline de Scoring de Crédit</h3>
+                <p>Projet ML pour une startup fictive de microfinance.</p>
+                <a href="projects.html" class="btn">Voir le projet Scoring de Crédit</a>
+            </article>
+
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contact-form">
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+            <p id="form-feedback" aria-live="polite"></p>
+
+            <div class="contact-infos">
+                <p>Email : <a href="mailto:ac6595401@gmail.com">ac6595401@gmail.com</a></p>
+                <p>LinkedIn : <a href="https://www.linkedin.com/in/alseny-camara-081563204" target="_blank"
+                        rel="noopener">linkedin.com/in/alseny-camara-081563204</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Alseny CAMARA. Conçu selon les principes de la finance éthique.</p>
+        <p>
+            <a href="mailto:ac6595401@gmail.com">Email</a> |
+            <a href="https://www.linkedin.com/in/alseny-camara-081563204" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+</body>
+
+</html>

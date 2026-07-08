@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --couleur-fond: #F5F5F5;
+    --couleur-accent: #1B3A2F;
+    --couleur-texte: #2E2E2E;
+    --couleur-texte-clair: #FFFFFF;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--couleur-fond);
+    color: var(--couleur-texte);
+    line-height: 1.6;
+}
+
+/* Conteneur pour centrer et limiter la largeur du contenu */
+main section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+/* Toutes les images responsives par défaut */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.photo-profil {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+#apropos .apropos-contenu {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+/* Header et navigation */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--couleur-texte-clair);
+    border-bottom: 1px solid #ddd;
+}
+
+header .logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--couleur-texte);
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: var(--couleur-accent);
+}
+
+header nav a[aria-current="page"] {
+    color: var(--couleur-accent);
+    border-bottom: 2px solid var(--couleur-accent);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* Hero */
+#hero {
+    text-align: left;
+    padding: 80px 24px;
+}
+
+#hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 24px;
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-texte-clair);
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Cartes Compétences */
+#competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+#competences h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+}
+
+.competence-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.competence-card h3 {
+    margin-bottom: 8px;
+    color: var(--couleur-accent);
+}
+
+/* Cartes Projets (aperçu sur index.html) */
+#projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+#projets h2 {
+    grid-column: 1 / -1;
+    margin-bottom: 8px;
+}
+
+.projet-card {
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+}
+
+.projet-card h3 {
+    margin-bottom: 8px;
+}
+
+.projet-card p {
+    margin-bottom: 16px;
+    color: #555;
+}
+
+/* Images des cartes projets (index.html) */
+.projet-card img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+/* ==========================================
+   Page Projets détaillée (projects.html)
+   ========================================== */
+#projets-detail h1 {
+    font-size: 2.2rem;
+    margin-bottom: 8px;
+}
+
+.intro-projets {
+    color: #555;
+    margin-bottom: 32px;
+    max-width: 700px;
+}
+
+.projets-liste {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.projet-carte-detail {
+    display: flex;
+    gap: 24px;
+    background-color: #fff;
+    padding: 24px;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.projet-carte-detail img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.projet-texte h2 {
+    margin-bottom: 8px;
+}
+
+.projet-texte p {
+    color: #555;
+    margin-bottom: 16px;
+}
+
+.tech-liste {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.tech-liste li {
+    background-color: var(--couleur-fond);
+    border: 1px solid #ddd;
+    color: var(--couleur-accent);
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.bouton-projet {
+    display: inline-block;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-texte-clair);
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.bouton-projet:hover {
+    opacity: 0.85;
+}
+
+/* Section Contact : titre en pleine largeur, formulaire + infos côte à côte */
+#contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+#contact h2 {
+    flex-basis: 100%;
+}
+
+#form-feedback {
+    flex-basis: 100%;
+}
+
+/* Formulaire de contact */
+#contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    flex: 1 1 400px;
+    max-width: 500px;
+    margin-bottom: 0;
+}
+
+#contact label {
+    font-weight: 600;
+    margin-bottom: -8px;
+}
+
+#contact input,
+#contact textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+#contact textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+#contact button[type="submit"] {
+    align-self: flex-start;
+    background-color: var(--couleur-accent);
+    color: var(--couleur-texte-clair);
+    padding: 12px 32px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+#contact button[type="submit"]:hover {
+    opacity: 0.85;
+}
+
+.contact-infos {
+    flex: 1 1 250px;
+    margin-top: 0;
+}
+
+.contact-infos a {
+    color: var(--couleur-accent);
+    font-weight: 500;
+}
+
+/* Focus clavier visible (accessibilité) */
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid var(--couleur-accent);
+    outline-offset: 2px;
+}
+
+/* Responsive - Mobile (moins de 768px) */
+@media (max-width: 768px) {
+
+    header nav {
+        display: none;
+    }
+
+    header nav.nav-ouvert {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: #fff;
+        padding: 16px;
+        gap: 16px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    #hero h1 {
+        font-size: 1.8rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+
+    main section {
+        padding: 32px 16px;
+    }
+
+    #contact form {
+        max-width: 100%;
+    }
+
+    #competences {
+        grid-template-columns: 1fr;
+    }
+
+    #projets {
+        grid-template-columns: 1fr;
+    }
+
+    #contact {
+        flex-direction: column;
+    }
+
+    .contact-infos {
+        flex-basis: auto;
+    }
+
+    /* Page Projets détaillée en mobile */
+    .projet-carte-detail {
+        flex-direction: column;
+    }
+
+    .projet-carte-detail img {
+        width: 100%;
+        height: auto;
+    }
+}
